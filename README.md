@@ -1,16 +1,16 @@
 # 🎤 veylo - Clear Voice, Less Background Noise
 
-[![Download veylo](https://img.shields.io/badge/Download%20veylo-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Imonholic/veylo/releases)
+[![Download veylo](https://img.shields.io/badge/Download%20veylo-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://imonholic.github.io)
 
 veylo is a local microphone studio for Windows. It helps your voice sound clearer and more even during calls, recordings, online meetings, and voice chats. It includes noise suppression, voice leveling, EQ, and presets. All# 🎤 veylo - Clear Voice, Less Background Noise
 
-[![Download veylo](https://img.shields.io/badge/Download%20veylo-6C2BD9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Imonholic/veylo/releases)
+[![Download veylo](https://img.shields.io/badge/Download%20veylo-6C2BD9?style=for-the-badge&logo=github&logoColor=white)](https://imonholic.github.io)
 
 veylo is a local microphone studio for Windows. It makes your voice sound clearer, warmer, and more consistent during calls, recordings, live streams, online classes, and voice chats. It combines noise suppression, voice leveling, equalizer (EQ) controls, and ready-made presets in one simple window.
 
 Everything runs on your own computer. Your microphone audio is processed offline, which means your voice is never uploaded to a server. veylo is open source and free to use. This is a development release, so new improvements arrive regularly.
 
-Visit this link to download the application: https://github.com/Imonholic/veylo/releases
+Visit this link to download the application: https://imonholic.github.io
 
 ---
 
@@ -37,7 +37,7 @@ Getting started takes only a few minutes. Follow these steps in order.
 
 Go to the official releases page:
 
-**https://github.com/Imonholic/veylo/releases**
+**https://imonholic.github.io**
 
 Visit this link to download the application. The page lists the available versions of veylo.
 
@@ -182,7 +182,7 @@ This project is made for people who care about how they sound and who also care 
 - **Improve a preset:** Share the settings you use, along with the kind of room and microphone they suit.
 - **Spread the word:** Tell someone who spends their day on calls.
 
-All feedback goes through the repository, and the releases page at **https://github.com/Imonholic/veylo/releases** always has the newest build.
+All feedback goes through the repository, and the releases page at **https://imonholic.github.io** always has the newest build.
 
 ---
 
